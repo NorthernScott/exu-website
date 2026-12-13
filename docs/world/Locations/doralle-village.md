@@ -8,3 +8,7 @@ references:
 ---
 
 # Doralle Village
+
+Doralle Village — or simply "our village," as its Ki'Nau residents call it — is a small, unaffiliated settlement on the shore of the largest lake in the Doralle Wood, at the feet of the western slopes of the Cyrios Mountains along the [Menagerie Coast](https://criticalrole.fandom.com/wiki/Menagerie_Coast).
+
+[Helga Hirscka](../../the-party/helga-hirscka.md) grew up here before travelling to [Nicodranas](Nicodranas/index.md).

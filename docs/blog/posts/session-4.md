@@ -1,9 +1,9 @@
 ---
 title: "Session 4: After the Wave"
 date created: Saturday, February 21st 2026, 6:00:05 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
-aliases: []
-tags: []
+date modified: Sunday, March 1st 2026, 11:03:59 am
+aliases: [After the Wave]
+tags: [blog, sessions]
 references:
 authors: [NorthernScott]
 categories: [Sessions]

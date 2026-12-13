@@ -27,6 +27,10 @@ Sharp-witted, skeptical, and kind beneath the gruffness. Sister Thana does not s
 - Colleague of [Reverend Haim Cortho](rev-haim-cortho.md)
 - Present when [Alarise Stormshore](../the-party/alarise-stormshore.md) underwent her communion ritual
 
+## Appearances
+
+- [Session 3: The Rising Sea](../blog/posts/session-3.md) — Witnessed Alarise's communion ritual
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

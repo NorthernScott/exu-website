@@ -108,7 +108,7 @@ Follow the template structure with sections for:
 
 - Summary table (for PCs)
 - Role (for NPCs)
-- Appearance (with image using `![Name|400](path){ width=400, align=right }`)
+- Appearance (with image using `![Name](path){ width=400, align=right }`)
 - Personality
 - Relationships table (for PCs)
 - Spoiler sections using `> [!DANGER]- Spoilers` callout

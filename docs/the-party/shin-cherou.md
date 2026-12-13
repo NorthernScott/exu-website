@@ -17,22 +17,22 @@ references:
 | Species:     | Hobgoblin                                                         |
 | Gender:      | Female (she/her)                                                  |
 | Age:         | 34                                                                |
-| From:        | Nicodranas, Clovis Concord, Menagerie Coast                       |
+| From:        | [Nicodranas](../world/Locations/Nicodranas/index.md), [Clovis Concord](../world/factions/clovis-concord.md), Menagerie Coast |
 | Class        | Cleric, Life Domain                                               |
-| Deity:       | [Avandra](https://criticalrole.fandom.com/wiki/The_Changebringer) |
+| Deity:       | [Avandra](../world/religion/Avandra.md) |
 | Affiliation: | Church of the Changebringer                                       |
 
 ### Where Is She Now?
 
 ## Description
 
-![Photo Not Submitted|200](../assets/images/shin-cherou.png){ width=200, align=right }
+![Shin Cherou](../assets/images/shin-cherou.png){ width=200, align=right }
 
 Shin stands just under six feet tall, her orange‑tinged skin marked with faint tribal tattoos signifying her devotion to Avandra. Her auburn hair is braided close to her scalp, and she wears simple clerical robes reinforced with leather bracers etched with the symbol of the Life Domain.
 
 ## Personality
 
-Shin is patient, nurturing, and pragmatic. She believes in uplifting others through compassion and small acts of kindness. Though her childhood was marked by hardship, she carries an unshakable optimism and a firm belief that everyone can change for the better. In the face of danger, she instinctively protects those weaker than herself.
+Shin is patient, nurturing, and pragmatic. She believes in uplifting others through compassion and small acts of kindness. Though her childhood was marked by hardship, she carries an unshakeable optimism and a firm belief that everyone can change for the better. In the face of danger, she instinctively protects those weaker than herself.
 
 ## Relationships
 
@@ -42,7 +42,9 @@ Shin is patient, nurturing, and pragmatic. She believes in uplifting others thro
 | Father       | Marco  |            | Fisher            | Nicodranas, Clovis Concord, Menagerie Coast |
 | Sister       | Linn   | F30        | Homemaker, Weaver | Nicodranas, Clovis Concord, Menagerie Coast |
 | Brother      | Finn   | M22        | Unemployed        | Nicodranas, Clovis Concord, Menagerie Coast |
-|              |        |            |                   |                                             |
+| Charge       | [Lucien Sugea](lucien-sugea.md) | M19, Half-Elf | Sorcerer | [Nicodranas](../world/Locations/Nicodranas/index.md) |
+| Employer     | [The Marquess](../npcs/the-marquess.md) | F45, Half-Elf | Marquess | [Nicodranas](../world/Locations/Nicodranas/index.md) |
+| Contact      | [Rev. Seraphine Duroy](../npcs/rev-seraphine-duroy.md) | F | Palace Chaplain | [Nicodranas](../world/Locations/Nicodranas/index.md) |
 
 ## Family
 

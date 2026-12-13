@@ -1,15 +1,15 @@
 ---
 title: Lazy DM Prep Guide
 date created: Saturday, February 21st 2026, 1:31:40 pm
-date modified: Saturday, February 21st 2026, 6:03:23 pm
-aliases: [lazy dm, prep checklist, session prep]
-tags: [dm-only, prep, reference]
-references: ['"Return of the Lazy Dungeon Master by Michael Shea (Sly Flourish)', '"The Lazy Dungeon Master by Michael Shea (Sly Flourish)', '2012"', '2018"']
+date modified: Sunday, March 1st 2026, 11:17:51 am
+aliases: [lazy dm, prep-guide]
+tags: [dm-only, session-prep]
+references: ['"Return of the Lazy Dungeon Master by Michael Shea (Sly Flourish)', '"The Lazy Dungeon Master by Michael Shea (Sly Flourish)']
 ---
 
 # Lazy DM Prep Guide
 
-A practical session prep framework for this Exandria campaign, distilled from Mike Shea’s *The Lazy Dungeon Master* (2012) and *Return of the Lazy Dungeon Master* (2018), and tailored to our table.
+*A practical session prep framework for this Exandria campaign, distilled from Mike Shea’s The Lazy Dungeon Master (2012) and Return of the Lazy Dungeon Master (2018), and tailored to our table.*
 
 ---
 
@@ -29,7 +29,7 @@ You can improvise NPC names on the fly (or pull from a list). You cannot easily 
 
 **2. Let the players’ choices drive the story.**
 
-Your prep should create a *situation*, not a *plot*. The players decide what happens. Your session notes from Sessions 1-7 already show this instinct -- you set up locations (warehouse, Sluiceweave, tavern) and let the party choose their path. Lean into that.
+Your prep should create a *situation*, not a *plot*. The players decide what happens. Set up locations (warehouse, Sluiceweave, tavern) and let the party choose their path.
 
 ---
 

@@ -280,7 +280,8 @@
   "displayLintOnFileChangeNotice": false,
   "settingsConvertedToConfigKeyValues": true,
   "foldersToIgnore": [
-    "templates"
+    "templates",
+    "site"
   ],
   "filesToIgnore": [],
   "linterLocale": "system-default",

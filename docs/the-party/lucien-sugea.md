@@ -28,7 +28,7 @@ Lucien has just completed his first successful business deal and is on top of th
 
 ## Description
 
-![Photo Not Submitted|200](../assets/images/photo-missing.png){ width=200, align=right }
+![Photo Not Submitted](../assets/images/photo-missing.png){ width=200, align=right }
 
 ## Personality
 

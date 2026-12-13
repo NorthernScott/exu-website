@@ -1,9 +1,9 @@
 ---
 title: Session 8 Notes
 date created: Saturday, February 21st 2026, 4:52:15 pm
-date modified: Sunday, February 22nd 2026, 12:28:17 pm
+date modified: Sunday, March 1st 2026, 11:00:06 am
 aliases: [session 8 notes]
-tags: [dm-only, session-notes]
+tags: [dm-only, session-notes, sessions]
 references:
 prep file: "[[session-8-prep]]"
 ---
@@ -61,7 +61,7 @@ prep file: "[[session-8-prep]]"
 - They learned that the thugs were part of The Myriad (thieves guild), and they were warned to stay away from the neighbourhood.
 - They learned that the man who runs the warehouse and who leads the Myriad in the Skew is a gnome named Crawley.
 - The party engaged in some minor combat but mostly distracted them and escaped.
-- About a block away, they were pulled into a doorway by a gnomish man named [[Gimbleblock Turnscrew]].
+- About a block away, they were pulled into a doorway by a gnomish man named Gimbleblock Turnscrew.
 - Gimbleblock is an artificer, and told them them that he used to know Crawley. He thinks that Crawley is beyond saving because “he doesn’t tinker.”
 - Gimbleblock offered to help them take down the warehouse because he’s tired of his neighbourhood being riddled by crime.
 - After some preparation, the party - led by Gimbleblock - snuck to the warehouse through a series of sewers, tunnels, basements, and alleys. They successfully snuck into the warehouse, defeated the guards, and pacified Crawley, all without alerting the rest of the Myriad agents in the area around the warehouse.

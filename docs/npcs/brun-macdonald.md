@@ -27,6 +27,12 @@ Brun is kind-hearted and community-minded. After the tsunami drove refugees from
 - Resident of [Nicodranas](../world/Locations/Nicodranas/index.md)
 - [Helga Hirscka](../the-party/helga-hirscka.md) is interested in him
 
+## Appearances
+
+- [Session 1: Moonlit Marvels](../blog/posts/session-1.md) — Met by the party at the carnival
+- [Session 4: After the Wave](../blog/posts/session-4.md) — Opened the carnival to tsunami refugees
+- [Session 7: Fire and Stone](../blog/posts/session-7.md) — Carnival attacked by mob
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

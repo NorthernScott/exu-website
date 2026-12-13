@@ -49,6 +49,7 @@
     "references": "multitext",
     "date created": "text",
     "date modified": "text",
-    "session date": "date"
+    "session date": "date",
+    "statblock": "text"
   }
 }

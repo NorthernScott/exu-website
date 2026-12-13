@@ -3,10 +3,11 @@ title: Session 8 Prep
 date created: Saturday, February 21st 2026, 4:38:28 pm
 date modified: Saturday, February 21st 2026, 4:39:01 pm
 aliases: [session 8 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date: 17 Dualahei 845 NE
 session date: 2026-01-25
+notes file: "[[session-8-notes]]"
 ---
 
 # Session 8 Prep

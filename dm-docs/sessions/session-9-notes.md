@@ -1,9 +1,13 @@
 ---
 title: Session 9 Notes
 date created: Sunday, February 22nd 2026, 10:44:39 am
-date modified: Sunday, February 22nd 2026, 4:32:21 pm
-aliases: [session 9 notes]
-tags: [dm-only, session-notes]
+date modified: Sunday, March 1st 2026, 11:04:57 am
+aliases:
+  - session 9 notes
+tags:
+  - dm-only
+  - session-notes
+  - sessions
 references:
 prep file: "[[session-9-prep]]"
 ---
@@ -38,32 +42,9 @@ prep file: "[[session-9-prep]]"
 
 ---
 
-## Quick Reference
-
-> Copy these from the prep file at session start. Keep this section compact -- it is your at-a-glance cheat sheet during play.
-
-**Strong Start:**
-
-We open on the party standing in the looted warehouse, surrounded by cages of extra-planar creatures -- a Couatl of Ioun watching them with ancient, knowing eyes, dretches snarling behind iron bars, the hippogriff shifting restlessly. Crawley is pacified but conscious, Gimbleblock is at their side, and outside the Myriad patrols continue their rounds. The snipers on the roof have figured out that something is going on inside and will soon sound the alarm.
-
-Dazz’s unlit lantern sits in someone’s pack, and they know from the Sluiceweave what happens when it is lit -- a fire elemental burst forth and destroyed everything. The question hangs in the air: what do they do with all of this before the Myriad comes checking in?
-
-**Secrets/Clues to Watch For:**
-
-1. [Copy from prep]
-2. [Copy from prep]
-3. [Copy from prep]
-
-**Combat Outs:**
-
-- [How can a fight end without a TPK?]
-- [Surrender / retreat / interruption triggers]
-
 ---
 
 ## Session Log
-
-> Add bullets as the session unfolds. Don’t narrate -- just capture key beats.
 
 - Alarise, Ada, and Helga decide to execute the 2 guards. Ada kills them with a magic missile.
 - Lucien wordlessly, coldly, psychopathically executes Crawley with Sorcerous Blast (Cold). His first shot is intercepted by the charmed guard who dies immediately. He makes eye contact with Gimbleblock and rolls a 25 persuasion check. Gimbleblock’s face sets. Lucien fires point blank at Crawley’s head. The blast hits him and encases his head in ice, causing him to suffocate to death.
@@ -399,116 +380,120 @@ Dazz’s unlit lantern sits in someone’s pack, and they know from the Sluicewe
 
 ---
 
-# Secrets and Clues -- Revealed This Session
+## Secrets and Clues -- Revealed This Session
 
-> Check off secrets/clues from the prep file as they come out. Track how they were delivered.
-
-- [ ] 1.
-- [ ] 2.
-- [ ] 3.
-- [ ] 4.
-- [ ] 5.
-- [ ] 6.
-- [ ] 7.
-- [ ] 8.
-- [ ] 9.
-- [ ] 10.
+- [x] The Couatl of Ioun is at the end of its life and has laid an egg. The party now has the egg.
+- [x] The extra-planar creatures in the warehouse are being trafficked by the Myriad.
+- [x] Room 4 at the Typhoon's Rest contains a summoning circle / portal.
+- [x] The portal leads to the Elemental Plane of Air — Ada was transported there.
+- [x] Zephyr is based at the Typhoon's Rest.
 
 **Additional reveals (improvised):**
 
-- [Anything revealed that was not in the prep]
+- The party invented "The Tempest" — a fictitious rival thieves guild — to cover their tracks with the Myriad.
+- Lucien's father Rico and younger brother Carlo frequent the Typhoon's Rest.
+- Gimbleblock created a "Gnomish Flashbang" from Shin's Gem of Brightness.
 
 ---
 
-# NPC Moments
-
-> What actually happened with NPCs? Did anyone surprise you or become more important than expected?
+## NPC Moments
 
 | NPC | What happened | Follow-up needed? |
 |-----|---------------|--------------------|
-| [Name] | [What they did, said, or how players reacted] | [Yes/No -- what?] |
-| [Name] | [What they did, said, or how players reacted] | [Yes/No -- what?] |
-| [Name] | [What they did, said, or how players reacted] | [Yes/No -- what?] |
+| Gimbleblock Turnscrew | Helped plan and execute the warehouse assault. Party gave him 1800 gp and a letter from Lucien. Helga gave him her pistol. Created a "Gnomish Flashbang" from Shin's gem. | Yes — he is now an ally with resources and a connection to the palace. |
+| Crawley | Executed by Lucien with Sorcerous Blast (Cold). Encased in ice and suffocated. | No — dead. But the Myriad will want answers. |
+| The Couatl | At the end of its life. Spoke with Shin, gave the party its egg, helped remove dangerous creatures. | Yes — what will the egg hatch into? |
+| Rico Sugea (Lucien's dad) | Encountered at the Typhoon's Rest with Carlo. Awkward but genuine attempt to connect with Lucien. Invited Lucien fishing. | Yes — Lucien agreed to go fishing tomorrow at 4 am. Emotional arc in progress. |
+| Carlo Sugea | Lucien's little brother. Excited about fishing. Connected with Lucien over catching fish. | Yes — could become a recurring presence. |
+| Zephyr | Arrived at the Typhoon's Rest during the fight. Forced to surrender. | Yes — prisoner. What does she know? Will she talk? |
+| "Gentleman Jack" | Swashbuckler who escaped during the tavern fight. The party does not know his name. | Yes — he is at large and will report to Caliban. |
 
 ---
 
-# Player Highlights
+## Player Highlights
 
-> One standout moment per player. Great raw material for writing the session recap blog post later.
+**Ada Glowsword:** Rolled a Nat 20 (28 total) on her Arcana check to identify the creatures and determine which were most dangerous. Accidentally stumbled into the summoning circle and was transported to the Elemental Plane of Air.
 
-**Ada Glowsword:** Rolling a Nat 20 on her Arcana check to identify and understand the creatures.
+**Alarise Stormshore:** Found the summoning circle in Room 4 and called Ada to investigate. Knocked out a pursuing thug with a single punch.
 
-**Alarise Stormshore:** [Moment]
+**Helga Hirscka:** Held the line during the tavern fight.
 
-**Helga Hirscka:** [Moment]
+**Lucien Sugea:** Two defining moments — the cold, psychopathic execution of Crawley (Sorcerous Blast to the head, eye contact with Gimbleblock, no hesitation) and the emotionally vulnerable reunion with his father and brother at the Typhoon's Rest.
 
-**Lucien Sugea:** [Moment]
-
-**Shin Cherou:** [Moment]
+**Shin Cherou:** Communed with the Couatl and secured the egg. Tried to bridge the gap between Lucien and his father during an awkward family conversation.
 
 **Killing blow / narration moments:**
 
-- [Any cinematic moments worth preserving verbatim]
+- Lucien's execution of Crawley: his first shot was intercepted by the charmed guard, who died instantly. Lucien made eye contact with Gimbleblock, then fired point-blank at Crawley's head, encasing it in ice.
 
 ---
 
-# What Worked / What Didn’t
+## What Worked / What Didn’t
 
 **Worked well:**
 
-- [What scene, mechanic, or choice landed?]
-- [What did the players visibly enjoy?]
-- [What pacing felt right?]
+- The warehouse resolution moved quickly and had real moral weight — the executions were a defining character moment for Lucien.
+- The Tempest invention was a great moment of player-driven creativity.
+- The Couatl interaction was touching and gave the party a tangible reward (the egg).
+- Lucien’s family scene at the Typhoon’s Rest was genuinely emotional. Rico and Carlo felt real.
+- The cliffhanger with Ada on the Plane of Air is a strong session ender.
 
 **Didn’t land:**
 
-- [What fell flat or confused the players?]
-- [What took too long or felt forced?]
+- [To be filled by DM]
 
 **Would do differently:**
 
-- [Knowing what you know now, what would you change?]
+- [To be filled by DM]
 
 ---
 
-# Carry Forward
-
-> The most important section. Everything here feeds directly into next session’s prep file.
+## Carry Forward
 
 **Unresolved threads:**
 
-- Will the Myriad pursue the party or the Tempests?
-- Will the Tempests pursue the party? Are they good or bad?
-- What will happen to the:
-	- Dretches
-	- Larvae
-	- Grick
-	- Empyrean Iotas
-	- Imps
-	- Hippogriff
-- [Thread left hanging mid-session]
+- Ada is stuck on the Elemental Plane of Air — how does the party get her back?
+- Zephyr is a prisoner — what does she know and will she cooperate?
+- Gentleman Jack escaped — he will report to Caliban.
+- Will the Myriad pursue the party or the fictitious “Tempest” guild?
+- What will happen to the escaped creatures (dretches, larvae, grick, empyrean iotas, imps)?
+- The hippogriff escaped into the city.
+- What will the Couatl egg hatch into?
 
 **New plot threads introduced:**
 
-- [Anything new that emerged from play]
-- [Anything new that emerged from play]
+- “The Tempest” — a fictitious thieves guild invented by the party. Could this take on a life of its own?
+- Lucien’s execution of Crawley — a dark character turn. How will this affect him and the party dynamic?
+- Lucien’s family: fishing trip with Rico and Carlo tomorrow at 4 am.
+- The summoning circle in Room 4 at the Typhoon’s Rest — portal to the Plane of Air.
 
 **PC arc developments to honor next session:**
 
-- [Which character arcs moved? What do they expect or deserve next?]
+- Lucien: The execution and the family reunion are two sides of the same coin. His capacity for both coldness and vulnerability needs to be honoured.
+- Ada: Trapped on another plane. Her rescue is the immediate priority.
+- Shin: Growing into a leadership/mediator role (Couatl, family mediation).
+- Alarise: Found the portal — her investigation instincts are sharp.
 
 **Secrets/clues NOT revealed (carry to next session):**
 
-- [List by number from the prep file: e.g., “#4 -- the map in the strongbox”]
+- Dazz’s true nature (Efreeti)
+- Caliban’s true nature (Djinni) and his full plan (the Shard, the Citadel of Ice and Steel)
+- The Marquess’s connection to U’kotoa
+- U’kotoa’s role in stopping the tsunami
+- Rasha al-Nadir’s identity as a Djinn Hunter
 
 **Promises made (to players or in-fiction):**
 
-- [Any commitments, deals, or expectations set]
+- Lucien promised to go fishing with his dad and brother tomorrow morning (4 am at the palace).
+- Lucien gave Gimbleblock a sealed letter of introduction to the palace.
+- The party gave Gimbleblock 1800 gp for the neighbourhood.
 
 ---
 
-# DM Notes
+## DM Notes
 
-[Anything else: rulings you need to look up, pacing observations, player dynamics, ideas that struck you mid-session, things to foreshadow.]
-
-- [Note]
+- Lucien's execution of Crawley was a major character-defining moment. The party hasn't fully reckoned with it yet.
+- Rico's name was established this session. His boat is the "Sun Dappler."
+- The "Gnomish Flashbang" is Shin's Gem of Brightness encased in one of Gimbleblock's devices.
+- Helga gave Gimbleblock her pistol — she is now unarmed in that regard.
+- The fight at the Typhoon's Rest was interrupted by the session ending. Caliban would have appeared if it had continued.

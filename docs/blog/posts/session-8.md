@@ -1,9 +1,9 @@
 ---
 title: "Session 8: The Skew Job"
 date created: Saturday, February 21st 2026, 6:01:09 pm
-date modified: Saturday, February 21st 2026, 6:03:04 pm
-aliases: []
-tags: []
+date modified: Sunday, March 1st 2026, 11:04:22 am
+aliases: [The Skew Job]
+tags: [blog, sessions]
 references:
 authors: [NorthernScott]
 categories: [Sessions]

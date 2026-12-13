@@ -1,12 +1,13 @@
 ---
 title: "Session 4 Prep: After the Wave"
 date created: Sunday, August 17th 2025, 8:55:05 am
-date modified: Saturday, February 21st 2026, 6:03:23 pm
+date modified: Sunday, March 1st 2026, 10:58:19 am
 aliases: [session 4 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date: 14-15 Dualahei 845 PD
 session date:
+notes file: "[[session-4-notes]]"
 ---
 
 # Session 4 Prep: After the Wave

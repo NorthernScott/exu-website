@@ -1,12 +1,13 @@
 ---
 title: "Session 7 Prep: The Hunt for Caliban"
 date created: Saturday, November 22nd 2025, 9:46:04 pm
-date modified: Sunday, February 22nd 2026, 1:29:48 pm
+date modified: Sunday, March 1st 2026, 10:59:41 am
 aliases: [session 7 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date: 15-16 Dualahei 845 PD
 session date:
+notes file: "[[session-7-notes]]"
 ---
 
 # Session 7 Prep: The Hunt for Caliban
@@ -194,10 +195,10 @@ A non-descript warehouse in the skew that is a centre of Myriad smuggling.
 
 15 minutes after censers are disturbed:
 
-| Creature | Source | HP | AC | Notes |
-|----------|--------|----|----|-------|
-| Zephyr (Priest, modified) | MM 348 | - | - | Cantrips: gust, shocking grasp, thunderclap. 1st: feather fall, thunderwave, witch bolt. 2nd: gust of wind, warding wind. 3rd: call lightning, wind wall. Flees at <15 HP. |
-| Air Elemental x2 | MM 124 | - | - | Direct combat while Zephyr controls battlefield |
+| Creature                  | Source | HP  | AC  | Notes                                                                                                                                                                      |
+| ------------------------- | ------ | --- | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Zephyr (Priest, modified) | MM 348 | -   | -   | Cantrips: gust, shocking grasp, thunderclap. 1st: feather fall, thunderwave, witch bolt. 2nd: gust of wind, warding wind. 3rd: call lightning, wind wall. Flees at <15 HP. |
+| Air Elemental x2          | MM 124 | -   | -   | Direct combat while Zephyr controls battlefield                                                                                                                            |
 
 ### Midnight Shipment Combat
 

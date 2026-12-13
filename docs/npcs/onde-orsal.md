@@ -15,7 +15,7 @@ The mentor and teacher of Ada Glowsword.
 
 ## Appearance
 
-![Onde Orsal|200](../assets/images/onde-orsal.png){ width=200, align=right }
+![Onde Orsal](../assets/images/onde-orsal.png){ width=200, align=right }
 
 A young half-human / half-orc abjurer of the Cobalt Soul, stationed at the Cobalt Reserve in [Zadash](../world/Locations/zadash.md). There is an ongoing debate among the student body as to whether he should be called “McDreamy” or “McSteamy.”
 
@@ -30,6 +30,10 @@ Sweet and almost painfully shy, there was a time when Onde was routinely underes
 - Mentor to [Ada Glowsword](../the-party/ada-glowsword.md)
 - Mage of the [Cobalt Soul](../world/factions/cobalt-soul.md)
 - Resident of [Zadash](../world/Locations/zadash.md)
+
+## Appearances
+
+- [Session 4: After the Wave](../blog/posts/session-4.md) — Contacted by Ada via Sending spell
 
 > [!DANGER]- Spoilers
 > ## Motivation

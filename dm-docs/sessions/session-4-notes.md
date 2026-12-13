@@ -1,9 +1,9 @@
 ---
 title: Session 4 Notes
 date created: Saturday, February 21st 2026, 4:30:30 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
+date modified: Sunday, March 1st 2026, 10:58:04 am
 aliases: [session 4 notes]
-tags: [dm-only, session-notes]
+tags: [dm-only, session-notes, sessions]
 references:
 in-game date: 14-15 Dualahei 845 PD
 prep file: "[[session-4-prep]]"

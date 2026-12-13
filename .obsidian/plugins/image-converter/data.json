@@ -214,7 +214,7 @@
   "modalBehavior": "never",
   "singleImageModalSettings": {
     "conversionPresetName": "None",
-    "outputFormat": "NONE",
+    "outputFormat": "PNG",
     "quality": 100,
     "colorDepth": 1,
     "resizeMode": "Width",
@@ -316,10 +316,12 @@
     ]
   },
   "isImageAlignmentEnabled": true,
-  "imageAlignment_cacheCleanupInterval": 3600000,
-  "imageAlignment_cacheLocation": "plugin",
+  "imageAlignmentDefaultAlignment": "none",
+  "imageAlignmentCacheCleanupInterval": 3600000,
+  "imageAlignmentCacheLocation": "config",
   "isDragResizeEnabled": true,
   "isScrollResizeEnabled": true,
+  "isDragAspectRatioLocked": false,
   "isResizeInReadingModeEnabled": false,
   "resizeSensitivity": 0.1,
   "scrollwheelModifier": "Shift",
@@ -330,6 +332,7 @@
   "enableContextMenu": true,
   "showSpaceSavedNotification": true,
   "revertToOriginalIfLarger": false,
+  "minimumCompressionSavingsInKB": 30,
   "enableImageCaptions": true,
   "skipCaptionExtensions": "icns",
   "captionFontSize": "var(--font-smaller)",
@@ -344,5 +347,7 @@
   "captionLetterSpacing": "normal",
   "captionBorder": "none",
   "captionMarginTop": "4px",
-  "captionAlignment": "center"
+  "captionAlignment": "center",
+  "imageAlignment_cacheCleanupInterval": 3600000,
+  "imageAlignment_cacheLocation": "plugin"
 }

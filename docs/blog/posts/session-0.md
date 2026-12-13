@@ -1,15 +1,15 @@
 ---
 title: Session 0
 date created: Sunday, April 27th 2025, 10:24:52 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
-aliases: []
-tags: []
+date modified: Sunday, March 1st 2026, 11:03:55 am
+aliases: [Session 0, Session Zero]
+tags: [blog]
 references:
 authors: [NorthernScott]
 categories: [Sessions]
 date: 2025-04-13
 draft: false
-links: [Ground-Rules.md, House-Rules.md]
+links: [ground-rules.md, house-rules.md]
 ---
 
 # Session 0

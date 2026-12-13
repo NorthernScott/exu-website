@@ -6,11 +6,11 @@
         "type": "split",
         "children": [
           {
-            "id": "a7bd06c59a8b68d2",
+            "id": "85f27f1fa7c6461f",
             "type": "tabs",
             "children": [
               {
-                "id": "6653dbad61dc3631",
+                "id": "7c94d864c5ca1bb6",
                 "type": "leaf",
                 "state": {
                   "type": "empty",
@@ -31,6 +31,7 @@
           {
             "id": "7a322518a0f2c430",
             "type": "tabs",
+            "dimension": 67.6056338028169,
             "children": [
               {
                 "id": "517c6468f65e4a73",
@@ -73,48 +74,12 @@
                 }
               }
             ]
-          }
-        ],
-        "direction": "horizontal",
-        "width": 300
-      },
-      "right": {
-        "id": "f13de474ac26bd19",
-        "type": "split",
-        "children": [
+          },
           {
-            "id": "34cc504e11c7d1d9",
+            "id": "2db0567dc744242a",
             "type": "tabs",
+            "dimension": 32.3943661971831,
             "children": [
-              {
-                "id": "2520415aaeef81cd",
-                "type": "leaf",
-                "state": {
-                  "type": "outline",
-                  "state": {
-                    "followCursor": false,
-                    "showSearch": false,
-                    "searchQuery": ""
-                  },
-                  "icon": "lucide-list",
-                  "title": "Outline"
-                }
-              },
-              {
-                "id": "b5d99f05eee41e6e",
-                "type": "leaf",
-                "state": {
-                  "type": "tag",
-                  "state": {
-                    "sortOrder": "frequency",
-                    "useHierarchy": true,
-                    "showSearch": false,
-                    "searchQuery": ""
-                  },
-                  "icon": "lucide-tags",
-                  "title": "Tags"
-                }
-              },
               {
                 "id": "3d6c367cebba4b67",
                 "type": "leaf",
@@ -139,15 +104,99 @@
                 "state": {
                   "type": "outgoing-link",
                   "state": {
+                    "file": "Plot Hook Ideas.canvas",
                     "linksCollapsed": false,
                     "unlinkedCollapsed": true
                   },
                   "icon": "links-going-out",
-                  "title": "Outgoing links"
+                  "title": "Outgoing links from Plot Hook Ideas"
+                }
+              },
+              {
+                "id": "b5d99f05eee41e6e",
+                "type": "leaf",
+                "state": {
+                  "type": "tag",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "useHierarchy": true,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-tags",
+                  "title": "Tags"
+                }
+              },
+              {
+                "id": "2520415aaeef81cd",
+                "type": "leaf",
+                "state": {
+                  "type": "outline",
+                  "state": {
+                    "file": "Plot Hook Ideas.canvas",
+                    "followCursor": false,
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-list",
+                  "title": "Outline of Plot Hook Ideas"
                 }
               }
-            ],
-            "currentTab": 2
+            ]
+          }
+        ],
+        "direction": "horizontal",
+        "width": 300
+      },
+      "right": {
+        "id": "f13de474ac26bd19",
+        "type": "split",
+        "children": [
+          {
+            "id": "a5e4bee8245af70d",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "db44d01243d843da",
+                "type": "leaf",
+                "state": {
+                  "type": "CALENDARIUM",
+                  "state": {
+                    "calendar": "ID_d80bfb99bbd8",
+                    "ephemeral": {
+                      "viewState": 1,
+                      "displaying": {
+                        "day": 15,
+                        "month": 2,
+                        "year": 845
+                      },
+                      "displayDayNumber": false,
+                      "displaySeasonColors": true,
+                      "interpolateColors": true,
+                      "displayMoons": true,
+                      "displayWeather": true
+                    },
+                    "id": "ID_189b4b89cb88"
+                  },
+                  "icon": "CALENDARIUM",
+                  "title": "Calendarium"
+                }
+              },
+              {
+                "id": "5fb6f85aa01e40f9",
+                "type": "leaf",
+                "state": {
+                  "type": "all-properties",
+                  "state": {
+                    "sortOrder": "frequency",
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
+                  "icon": "lucide-archive",
+                  "title": "All properties"
+                }
+              }
+            ]
           }
         ],
         "direction": "horizontal",
@@ -165,12 +214,11 @@
           "workspaces:Manage workspace layouts": false,
           "table-editor-obsidian:Advanced Tables Toolbar": false,
           "templater-obsidian:Templater": false,
-          "obsidian-5e-statblocks:Open Creature pane": false,
           "calendarium:Open Calendarium": false
         }
       },
-      "active": "2520415aaeef81cd",
-      "mtime": "2026-02-22T16:36:15-07:00"
+      "active": "7c94d864c5ca1bb6",
+      "mtime": "2026-03-01T11:43:11-07:00"
     },
     "Game Session": {
       "main": {

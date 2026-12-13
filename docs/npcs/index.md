@@ -22,7 +22,7 @@ hide: [toc]
 	- [Watch Captain Doria Venn](doria-venn.md)
 - ## Friends  :material-emoticon-happy:
 	- [Brun the Behemoth MacDonald](brun-macdonald.md)
-	- [Dazz](../world/Locations/Nicodranas/index.md#the-verdant-veil---enchanted-oddities--arcane-fineries)
+	- [Dazz](../world/Locations/Nicodranas/index.md#the-verdant-veil-enchanted-oddities-arcane-fineries)
 	- [Nana Morri](nana-morri.md)
 	- [Pumat Sol](pumat-sol.md)
 	- [The Marquess](the-marquess.md)

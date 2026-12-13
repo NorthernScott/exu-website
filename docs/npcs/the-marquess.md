@@ -27,6 +27,11 @@ Aloof and meticulously composed, the Marquess projects an air of being unbothere
 - Ruler of [Nicodranas](../world/Locations/Nicodranas/index.md), residing in the Marquis Demesne
 - Employer of [Rev. Seraphine Duroy](rev-seraphine-duroy.md), the Palace Chaplain
 
+## Appearances
+
+- [Session 3: The Rising Sea](../blog/posts/session-3.md) — Furious at Lucien's endangerment; threatened Shin
+- [Session 7: Fire and Stone](../blog/posts/session-7.md) — Challenged Lucien about the power of the temples
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

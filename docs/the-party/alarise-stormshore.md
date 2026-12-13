@@ -17,7 +17,7 @@ references:
 | Species:     | Human                      |
 | Gender:      | Female (she/her)           |
 | Age:         | 23                         |
-| From:        | Zadash, Dwendalian Empire  |
+| From:        | [Zadash](../world/Locations/zadash.md), Dwendalian Empire  |
 | Class:       | Monk, Way of the Open Hand |
 | Deity:       | Raven Queen                |
 | Affiliation: | Trust of Winter            |
@@ -26,7 +26,7 @@ references:
 
 ## Description
 
-![Photo Not Submitted|200](../assets/images/photo-missing.png){ width=200, align=right }
+![Photo Not Submitted](../assets/images/photo-missing.png){ width=200, align=right }
 
 ## Personality
 
@@ -34,11 +34,10 @@ Alarise is a Dwendalian “mall goth.” Impetuous and somewhat hot headed as a 
 
 ## Key Relationships
 
-| Relationship | Name | Age | Occupation | Location | Note |
-| ------------ | ---- | --- | ---------- | -------- | ---- |
-|              |      |     |            |          |      |
-|              |      |     |            |          |      |
-|              |      |     |            |          |      |
+| Relationship  | Name | Age | Occupation | Location | Note |
+| ------------- | ---- | --- | ---------- | -------- | ---- |
+| Temple Leader | [Rev. Haim Cortho](../npcs/rev-haim-cortho.md) |     | Reverend   | [Nicodranas](../world/Locations/Nicodranas/index.md) | Facilitated her communion ritual |
+| Temple Monk   | [Sister Thana](../npcs/sister-thana.md) |     | Monk       | [Nicodranas](../world/Locations/Nicodranas/index.md) | Witnessed her communion ritual |
 
 ## Family
 
@@ -61,7 +60,7 @@ The clerics of the Matron are not an ascetic order. They subscribe to a “work 
 > [!INFO|inline end]+ Trinket
 > A small, rectangular piece of metal, slightly smaller than a snuff box, with two silver metallic cups on one end. It throws sparks when wet. Basically a 9-volt battery. She stole it from the house of a girl she didn’t like while at a house party in school.
 
-Her order sent her to Nicodranas.
+Her order sent her to [Nicodranas](../world/Locations/Nicodranas/index.md).
 
 Being in such a free-wheeling, colourful place has filled her with some tension. On the one hand, she is a young, energetic, and eager woman who is thrilled to be somewhere exotic and fun. On the other hand, she’s experiencing some culture shock and feeling a bit overwhelmed. The experience has also mixed her up, making her question her vocation just as she was coming to truly identify with it.
 

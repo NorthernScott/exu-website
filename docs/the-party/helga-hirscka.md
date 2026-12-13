@@ -17,19 +17,19 @@ references:
 | Species:     | Goliath                                        |
 | Gender:      | Female (she/her)                               |
 | Age:         | 25                                             |
-| From:        | Doralle Village, Unaffiliated, Menagerie Coast |
+| From:        | [Doralle Village](../world/Locations/doralle-village.md), Unaffiliated, Menagerie Coast |
 | Class:       | Barbarian, Path of the Wildheart               |
 | Deity:       | Kord                                           |
 | Affiliation: | Ki’Nau People                                  |
 
 ### Where Is She Now?
 
-- She’s recently arrived in Nicodranas and finds it very overwhelming and weird. She feels very out of place.
+- She’s recently arrived in [Nicodranas](../world/Locations/Nicodranas/index.md) and finds it very overwhelming and weird. She feels very out of place.
 - She has a certain amount of disdain for the people, and thinks the men are weak and soft. But is also intrigued by the comforts of the place.
 
 ## Description
 
-![Photo Not Submitted|200](../assets/images/photo-missing.png){ width=200, align=right }
+![Photo Not Submitted](../assets/images/photo-missing.png){ width=200, align=right }
 
 Helga is 7-8 feet tall.
 
@@ -57,13 +57,12 @@ When they returned with a posse almost two hours later, they found the flock int
 
 | Relationship | Name | Gender Age | Occupation | Location             |
 | ------------ | ---- | ---------- | ---------- | -------------------- |
-| Brother      |      | M15        |            | Lake Doralle Village |
-|              |      |            |            |                      |
-|              |      |            |            |                      |
+| Brother      |      | M15        |            | [Doralle Village](../world/Locations/doralle-village.md) |
+| Interest     | [Brun MacDonald](../npcs/brun-macdonald.md) | M | Strongman | [Nicodranas](../world/Locations/Nicodranas/index.md) |
 
 ## Family
 
-When people ask Helga where she’s from, it’s hard for her to answer because, as far as she knows, her village has no name. Her Ki’Nau people simply called it “our village.” Over time she’s started referring to it as Lake Doralle Village, since it is located on the shore of the biggest lake in the Doralle Wood, at the feet of the western slopes of the Cyrios Mountains.
+When people ask Helga where she’s from, it’s hard for her to answer because, as far as she knows, her village has no name. Her Ki’Nau people simply called it “our village.” Over time she’s started referring to it as [Doralle Village](../world/Locations/doralle-village.md), since it is located on the shore of the biggest lake in the Doralle Wood, at the feet of the western slopes of the Cyrios Mountains.
 
 Helga’s parents have both passed. Her mother died of consumption about 8 years ago, when Helga was 17. Her father died only two winters ago, taken by an avalanche during the Apogee Solstice.
 

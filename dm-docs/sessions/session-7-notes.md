@@ -1,9 +1,9 @@
 ---
 title: Session 7 Notes
 date created: Saturday, February 21st 2026, 4:32:18 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
+date modified: Sunday, March 1st 2026, 10:59:30 am
 aliases: [session 7 notes]
-tags: [dm-only, session-notes]
+tags: [dm-only, session-notes, sessions]
 references:
 in-game date: 15-16 Dualahei 845 PD
 prep file: "[[session-7-prep]]"

@@ -1,12 +1,13 @@
 ---
 title: "Session 6 Prep: The Sluiceweave, Part Deux"
 date created: Sunday, October 19th 2025, 8:45:49 am
-date modified: Saturday, February 21st 2026, 6:03:23 pm
+date modified: Sunday, March 1st 2026, 10:59:16 am
 aliases: [session 6 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date:
 session date:
+notes file: "[[session-6-notes]]"
 ---
 
 # Session 6 Prep: The Sluiceweave, Part Deux

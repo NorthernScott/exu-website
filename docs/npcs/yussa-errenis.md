@@ -15,7 +15,7 @@ Somewhat friendly contact of Ada Glowsword, who is at least assisting the Cobalt
 
 ## Appearance
 
-![Archmage Yussa Errenis|200](../assets/images/yussa-errenis.png){ width=200, align=right }
+![Archmage Yussa Errenis](../assets/images/yussa-errenis.png){ width=200, align=right }
 
 A striking high-elf with dark skin and white curly hair pulled back into a tight bun. He has chiselled features, though there are some crow’s feet wrinkles that are creeping in to show his age. He is shorter than an average elf, standing at around 5 feet, or a little less. He usually wears Prussian blue robes with intricate gold brocade trim, and gold jewellery. Like all elves, he appears ageless. And hot.
 

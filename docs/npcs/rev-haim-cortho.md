@@ -27,6 +27,10 @@ Kind and learned, Reverend Cortho carries himself with quiet authority. He leads
 - Colleague of [Sister Thana](sister-thana.md)
 - Facilitated [Alarise Stormshore](../the-party/alarise-stormshore.md)’s communion ritual
 
+## Appearances
+
+- [Session 3: The Rising Sea](../blog/posts/session-3.md) — Led Alarise’s communion ritual at the temple
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

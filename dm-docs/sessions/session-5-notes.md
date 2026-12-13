@@ -1,9 +1,9 @@
 ---
 title: Session 5 Notes
 date created: Saturday, February 21st 2026, 4:30:59 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
+date modified: Sunday, March 1st 2026, 10:58:32 am
 aliases: [session 5 notes]
-tags: [dm-only, session-notes]
+tags: [dm-only, session-notes, sessions]
 references:
 in-game date: [In-game date]
 prep file: "[[session-5-prep]]"

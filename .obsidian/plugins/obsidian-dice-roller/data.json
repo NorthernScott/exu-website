@@ -1,0 +1,781 @@
+{
+  "position": "RIGHT",
+  "showFudgeIcon": false,
+  "rollLinksForTags": false,
+  "copyContentButton": true,
+  "customFormulas": [],
+  "displayFormulaForMod": true,
+  "displayResultsInline": false,
+  "displayFormulaAfter": false,
+  "escapeDiceMod": true,
+  "signed": true,
+  "displayLookupRoll": true,
+  "formulas": {},
+  "defaultRoll": 1,
+  "defaultFace": 20,
+  "renderer": true,
+  "renderAllDice": true,
+  "addToView": true,
+  "renderTime": 2000,
+  "colorfulDice": true,
+  "scaler": 1,
+  "diceColor": "#ff8040",
+  "textColor": "#ffffff",
+  "textFont": "IBM Plex Serif",
+  "showLeafOnStartup": true,
+  "narrativeSymbolSet": "Genesys",
+  "displayAsSymbols": false,
+  "displayAsEmbed": true,
+  "round": "None",
+  "initialDisplay": "None",
+  "icons": [
+    {
+      "id": "dice-roller-d4",
+      "shape": "Triangle",
+      "formula": "d4",
+      "text": "4"
+    },
+    {
+      "id": "dice-roller-d6",
+      "shape": "Square",
+      "formula": "d6",
+      "text": "6"
+    },
+    {
+      "id": "dice-roller-d8",
+      "shape": "Diamond",
+      "formula": "d8",
+      "text": "8"
+    },
+    {
+      "id": "dice-roller-d10",
+      "shape": "Diamond",
+      "formula": "d10",
+      "text": "10"
+    },
+    {
+      "id": "dice-roller-d12",
+      "shape": "Dodecahedron",
+      "formula": "d12",
+      "text": "12"
+    },
+    {
+      "id": "dice-roller-d20",
+      "shape": "Icosahedron",
+      "formula": "d20",
+      "text": "20"
+    },
+    {
+      "id": "dice-roller-d100",
+      "shape": "Circle",
+      "formula": "d%",
+      "text": "%"
+    }
+  ],
+  "showRenderNotice": true,
+  "diceModTemplateFolders": {},
+  "replaceDiceModInLivePreview": true,
+  "version": "11.4.2",
+  "viewResults": [
+    {
+      "result": "74",
+      "original": "9d12",
+      "resultText": "9d12\n[9, 12, 12, 9, 3, 7, 12, 2, 8]",
+      "timestamp": 1772395961223,
+      "id": "6pYK9G00iAnO"
+    },
+    {
+      "result": "1",
+      "original": "1d4",
+      "resultText": "1d4\n[1]",
+      "timestamp": 1772395961223,
+      "id": "wZ-_E0iz_A1y"
+    },
+    {
+      "result": "30",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[6]+24",
+      "timestamp": 1772395961223,
+      "id": "ANSFZJOYiLJE"
+    },
+    {
+      "result": "42",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[20]+22",
+      "timestamp": 1772395961223,
+      "id": "Wr-M6dhhUVTj"
+    },
+    {
+      "result": "40",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[15]+25",
+      "timestamp": 1772395961224,
+      "id": "3jFqSOX6rgti"
+    },
+    {
+      "result": "38",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[12]+26",
+      "timestamp": 1772395961224,
+      "id": "uHDrA4TSRMSo"
+    },
+    {
+      "result": "42",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[16]+26",
+      "timestamp": 1772395961224,
+      "id": "XS2LJJBm2bOl"
+    },
+    {
+      "result": "34",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[10]+24",
+      "timestamp": 1772395961224,
+      "id": "cjpDktW9a2oK"
+    },
+    {
+      "result": "34",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[11]+23",
+      "timestamp": 1772395961224,
+      "id": "9TNzQVDqx-PQ"
+    },
+    {
+      "result": "35",
+      "original": "1d20+20",
+      "resultText": "1d20+20\n[15]+20",
+      "timestamp": 1772395961224,
+      "id": "Ue_kOE6GbVbD"
+    },
+    {
+      "result": "34",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[12]+22",
+      "timestamp": 1772395961224,
+      "id": "BFioQjd2BEmi"
+    },
+    {
+      "result": "6",
+      "original": "1d20+4",
+      "resultText": "1d20+4\n[2]+4",
+      "timestamp": 1772395961224,
+      "id": "Q_s5Czmf1gtC"
+    },
+    {
+      "result": "35",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[11]+24",
+      "timestamp": 1772395961224,
+      "id": "Il-mSsEPRUxP"
+    },
+    {
+      "result": "39",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[16]+23",
+      "timestamp": 1772395961225,
+      "id": "bb3SQ4ZxtU4f"
+    },
+    {
+      "result": "38",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[15]+23",
+      "timestamp": 1772395961225,
+      "id": "0mcQqqnSQoZV"
+    },
+    {
+      "result": "12",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[10]+2",
+      "timestamp": 1772395961225,
+      "id": "MumC7PBnFiIN"
+    },
+    {
+      "result": "37",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[12]+25",
+      "timestamp": 1772395961225,
+      "id": "IIHMpSIoLZ8X"
+    },
+    {
+      "result": "20",
+      "original": "2d8+10",
+      "resultText": "2d8+10\n[4, 6]+10",
+      "timestamp": 1772395961225,
+      "id": "QHeoEOWtBGTE"
+    },
+    {
+      "result": "45",
+      "original": "9d12",
+      "resultText": "9d12\n[3, 10, 1, 8, 1, 5, 6, 2, 9]",
+      "timestamp": 1772396023925,
+      "id": "TgpY-S_45Wjr"
+    },
+    {
+      "result": "2",
+      "original": "1d4",
+      "resultText": "1d4\n[2]",
+      "timestamp": 1772396023925,
+      "id": "8wPhJ-N0A5_F"
+    },
+    {
+      "result": "28",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[4]+24",
+      "timestamp": 1772396023925,
+      "id": "lsxZUi_NKeZa"
+    },
+    {
+      "result": "33",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[11]+22",
+      "timestamp": 1772396023925,
+      "id": "jpR4iI-Fdjt4"
+    },
+    {
+      "result": "28",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[3]+25",
+      "timestamp": 1772396023925,
+      "id": "0iSkBqQ6_dkP"
+    },
+    {
+      "result": "38",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[12]+26",
+      "timestamp": 1772396023925,
+      "id": "IzK-1Jb2dZ_Y"
+    },
+    {
+      "result": "35",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[9]+26",
+      "timestamp": 1772396023926,
+      "id": "-DhR_uDrfF74"
+    },
+    {
+      "result": "30",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[6]+24",
+      "timestamp": 1772396023926,
+      "id": "k3scaFVoTTv3"
+    },
+    {
+      "result": "33",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[10]+23",
+      "timestamp": 1772396023926,
+      "id": "UAJa3TrSoWWX"
+    },
+    {
+      "result": "29",
+      "original": "1d20+20",
+      "resultText": "1d20+20\n[9]+20",
+      "timestamp": 1772396023926,
+      "id": "ZYHIwQxoHGXN"
+    },
+    {
+      "result": "41",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[19]+22",
+      "timestamp": 1772396023926,
+      "id": "7Z4gPCrbam6x"
+    },
+    {
+      "result": "20",
+      "original": "1d20+4",
+      "resultText": "1d20+4\n[16]+4",
+      "timestamp": 1772396023926,
+      "id": "Pot7Kr8Eo_Tl"
+    },
+    {
+      "result": "31",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[7]+24",
+      "timestamp": 1772396023926,
+      "id": "MWWj5hwrcQea"
+    },
+    {
+      "result": "32",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[9]+23",
+      "timestamp": 1772396023926,
+      "id": "PhSTgGmxQlHT"
+    },
+    {
+      "result": "31",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[8]+23",
+      "timestamp": 1772396023926,
+      "id": "liJzuJgxWcwh"
+    },
+    {
+      "result": "10",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[8]+2",
+      "timestamp": 1772396023927,
+      "id": "Hxb74cyBQlkU"
+    },
+    {
+      "result": "33",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[8]+25",
+      "timestamp": 1772396023927,
+      "id": "CrLiDZFErJ17"
+    },
+    {
+      "result": "13",
+      "original": "2d8+10",
+      "resultText": "2d8+10\n[1, 2]+10",
+      "timestamp": 1772396023927,
+      "id": "dFEWQmVKoIb4"
+    },
+    {
+      "result": "69",
+      "original": "9d12",
+      "resultText": "9d12\n[11, 9, 7, 8, 7, 3, 1, 12, 11]",
+      "timestamp": 1772396030440,
+      "id": "3LRQ1zZwVVHs"
+    },
+    {
+      "result": "2",
+      "original": "1d4",
+      "resultText": "1d4\n[2]",
+      "timestamp": 1772396030440,
+      "id": "2XdfucDe0Xy7"
+    },
+    {
+      "result": "37",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[13]+24",
+      "timestamp": 1772396030440,
+      "id": "aFTXhCIc8vXP"
+    },
+    {
+      "result": "28",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[6]+22",
+      "timestamp": 1772396030440,
+      "id": "ajDE6n-aUxOk"
+    },
+    {
+      "result": "41",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[16]+25",
+      "timestamp": 1772396030440,
+      "id": "t7GvNHInCiJC"
+    },
+    {
+      "result": "41",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[15]+26",
+      "timestamp": 1772396030440,
+      "id": "x4SlfftcgerH"
+    },
+    {
+      "result": "30",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[4]+26",
+      "timestamp": 1772396030441,
+      "id": "clCfg1w1jouU"
+    },
+    {
+      "result": "44",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[20]+24",
+      "timestamp": 1772396030441,
+      "id": "AC6x5rxdBRm3"
+    },
+    {
+      "result": "29",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[6]+23",
+      "timestamp": 1772396030441,
+      "id": "SOOLbHL-qB7J"
+    },
+    {
+      "result": "39",
+      "original": "1d20+20",
+      "resultText": "1d20+20\n[19]+20",
+      "timestamp": 1772396030441,
+      "id": "4V6GA7toKVHN"
+    },
+    {
+      "result": "39",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[17]+22",
+      "timestamp": 1772396030441,
+      "id": "0PDTZ_DlbeS-"
+    },
+    {
+      "result": "16",
+      "original": "1d20+4",
+      "resultText": "1d20+4\n[12]+4",
+      "timestamp": 1772396030441,
+      "id": "C5mD_dF5Y0rQ"
+    },
+    {
+      "result": "43",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[19]+24",
+      "timestamp": 1772396030442,
+      "id": "XEjRfRkTg_Ks"
+    },
+    {
+      "result": "29",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[6]+23",
+      "timestamp": 1772396030442,
+      "id": "45kAd8nqlEoc"
+    },
+    {
+      "result": "36",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[13]+23",
+      "timestamp": 1772396030442,
+      "id": "N8NP_lm9D7Ns"
+    },
+    {
+      "result": "13",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[11]+2",
+      "timestamp": 1772396030443,
+      "id": "gTUbGJmJjq0y"
+    },
+    {
+      "result": "39",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[14]+25",
+      "timestamp": 1772396030443,
+      "id": "QjVO1lUmFZbM"
+    },
+    {
+      "result": "19",
+      "original": "2d8+10",
+      "resultText": "2d8+10\n[6, 3]+10",
+      "timestamp": 1772396030443,
+      "id": "C9jqGmwv4lMQ"
+    },
+    {
+      "result": "60",
+      "original": "9d12",
+      "resultText": "9d12\n[6, 8, 11, 2, 9, 9, 1, 8, 6]",
+      "timestamp": 1772396031194,
+      "id": "FNeoJYkgG2ds"
+    },
+    {
+      "result": "2",
+      "original": "1d4",
+      "resultText": "1d4\n[2]",
+      "timestamp": 1772396031194,
+      "id": "C4Mq-MDBY7sH"
+    },
+    {
+      "result": "36",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[12]+24",
+      "timestamp": 1772396031195,
+      "id": "dylhzKcfRwM0"
+    },
+    {
+      "result": "41",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[19]+22",
+      "timestamp": 1772396031195,
+      "id": "4C6WTrcKasfN"
+    },
+    {
+      "result": "39",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[14]+25",
+      "timestamp": 1772396031195,
+      "id": "OUE78P-yEolT"
+    },
+    {
+      "result": "32",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[6]+26",
+      "timestamp": 1772396031195,
+      "id": "iOY8c3402pon"
+    },
+    {
+      "result": "31",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[5]+26",
+      "timestamp": 1772396031195,
+      "id": "goC1xIopYu2T"
+    },
+    {
+      "result": "30",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[6]+24",
+      "timestamp": 1772396031195,
+      "id": "XII-f8sadF-L"
+    },
+    {
+      "result": "32",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[9]+23",
+      "timestamp": 1772396031195,
+      "id": "9scsV4FftjuY"
+    },
+    {
+      "result": "30",
+      "original": "1d20+20",
+      "resultText": "1d20+20\n[10]+20",
+      "timestamp": 1772396031196,
+      "id": "-r_fnoOG5-0j"
+    },
+    {
+      "result": "24",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[2]+22",
+      "timestamp": 1772396031196,
+      "id": "p8yBbQP3u899"
+    },
+    {
+      "result": "10",
+      "original": "1d20+4",
+      "resultText": "1d20+4\n[6]+4",
+      "timestamp": 1772396031196,
+      "id": "w_tSYhS4CXa6"
+    },
+    {
+      "result": "27",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[3]+24",
+      "timestamp": 1772396031196,
+      "id": "47LuAQAC7uDY"
+    },
+    {
+      "result": "28",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[5]+23",
+      "timestamp": 1772396031196,
+      "id": "1jhaFugPpId1"
+    },
+    {
+      "result": "39",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[16]+23",
+      "timestamp": 1772396031196,
+      "id": "fLpZsgEWrYtj"
+    },
+    {
+      "result": "20",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[18]+2",
+      "timestamp": 1772396031196,
+      "id": "_wQYI_jUXnEs"
+    },
+    {
+      "result": "27",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[2]+25",
+      "timestamp": 1772396031196,
+      "id": "LB_09oCQ8djc"
+    },
+    {
+      "result": "22",
+      "original": "2d8+10",
+      "resultText": "2d8+10\n[7, 5]+10",
+      "timestamp": 1772396031197,
+      "id": "7RHheLF-gngz"
+    },
+    {
+      "result": "62",
+      "original": "9d12",
+      "resultText": "9d12\n[6, 7, 8, 7, 5, 5, 8, 11, 5]",
+      "timestamp": 1772396039751,
+      "id": "SEqooK8_OVGP"
+    },
+    {
+      "result": "4",
+      "original": "1d4",
+      "resultText": "1d4\n[4]",
+      "timestamp": 1772396039757,
+      "id": "6uCl9DsdaGGt"
+    },
+    {
+      "result": "28",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[4]+24",
+      "timestamp": 1772396039758,
+      "id": "e-BdDuTv2OWZ"
+    },
+    {
+      "result": "25",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[3]+22",
+      "timestamp": 1772396039758,
+      "id": "RbO27dTzwTGv"
+    },
+    {
+      "result": "33",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[8]+25",
+      "timestamp": 1772396039758,
+      "id": "eGNIgma9tecC"
+    },
+    {
+      "result": "46",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[20]+26",
+      "timestamp": 1772396039758,
+      "id": "bYVLR2xJtAxo"
+    },
+    {
+      "result": "32",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[6]+26",
+      "timestamp": 1772396039758,
+      "id": "ojK1ksVugay-"
+    },
+    {
+      "result": "40",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[16]+24",
+      "timestamp": 1772396039759,
+      "id": "n14K4ON64wbh"
+    },
+    {
+      "result": "37",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[14]+23",
+      "timestamp": 1772396039759,
+      "id": "-No5OILzO1mz"
+    },
+    {
+      "result": "27",
+      "original": "1d20+20",
+      "resultText": "1d20+20\n[7]+20",
+      "timestamp": 1772396039759,
+      "id": "FM9ERqe8krXn"
+    },
+    {
+      "result": "35",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[13]+22",
+      "timestamp": 1772396039759,
+      "id": "EZj7lsrM4KE2"
+    },
+    {
+      "result": "15",
+      "original": "1d20+4",
+      "resultText": "1d20+4\n[11]+4",
+      "timestamp": 1772396039759,
+      "id": "p87pVTaNhlzm"
+    },
+    {
+      "result": "25",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[1]+24",
+      "timestamp": 1772396039760,
+      "id": "JjPK-atPbXYV"
+    },
+    {
+      "result": "34",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[11]+23",
+      "timestamp": 1772396039760,
+      "id": "zRtiqHNCsiyH"
+    },
+    {
+      "result": "28",
+      "original": "1d20+23",
+      "resultText": "1d20+23\n[5]+23",
+      "timestamp": 1772396039760,
+      "id": "D5gzGf8JyB_g"
+    },
+    {
+      "result": "18",
+      "original": "1d20+2",
+      "resultText": "1d20+2\n[16]+2",
+      "timestamp": 1772396039760,
+      "id": "im7n6UXCxZyW"
+    },
+    {
+      "result": "26",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[1]+25",
+      "timestamp": 1772396039760,
+      "id": "TejTiFTPYYe1"
+    },
+    {
+      "result": "17",
+      "original": "2d8+10",
+      "resultText": "2d8+10\n[2, 5]+10",
+      "timestamp": 1772396039760,
+      "id": "KUmGScohahtI"
+    },
+    {
+      "result": "46",
+      "original": "9d12",
+      "resultText": "9d12\n[3, 7, 8, 6, 2, 4, 1, 10, 5]",
+      "timestamp": 1772396049152,
+      "id": "8wDRSJnoA66v"
+    },
+    {
+      "result": "4",
+      "original": "1d4",
+      "resultText": "1d4\n[4]",
+      "timestamp": 1772396049152,
+      "id": "PTeJSa3dn17S"
+    },
+    {
+      "result": "77",
+      "original": "9d12",
+      "resultText": "9d12\n[7, 11, 12, 7, 5, 9, 10, 10, 6]",
+      "timestamp": 1772396049152,
+      "id": "JEddJg8rjbSz"
+    },
+    {
+      "result": "2",
+      "original": "1d4",
+      "resultText": "1d4\n[2]",
+      "timestamp": 1772396049153,
+      "id": "EAeXlPYv-FiN"
+    },
+    {
+      "result": "60",
+      "original": "9d12",
+      "resultText": "9d12\n[8, 8, 1, 10, 10, 12, 5, 4, 2]",
+      "timestamp": 1772396049153,
+      "id": "y8Ya42dLnMzU"
+    },
+    {
+      "result": "2",
+      "original": "1d4",
+      "resultText": "1d4\n[2]",
+      "timestamp": 1772396049153,
+      "id": "kWeTWQdaYC0a"
+    },
+    {
+      "result": "27",
+      "original": "1d20+24",
+      "resultText": "1d20+24\n[3]+24",
+      "timestamp": 1772396049153,
+      "id": "wI3v_Mo0kdIH"
+    },
+    {
+      "result": "30",
+      "original": "1d20+22",
+      "resultText": "1d20+22\n[8]+22",
+      "timestamp": 1772396049153,
+      "id": "gidg373suND-"
+    },
+    {
+      "result": "45",
+      "original": "1d20+25",
+      "resultText": "1d20+25\n[20]+25",
+      "timestamp": 1772396049153,
+      "id": "Vqoply-MmeHu"
+    },
+    {
+      "result": "40",
+      "original": "1d20+26",
+      "resultText": "1d20+26\n[14]+26",
+      "timestamp": 1772396049154,
+      "id": "_s2s64Ew4Mgc"
+    }
+  ]
+}

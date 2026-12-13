@@ -26,6 +26,10 @@ As a fey creature, Nana Morri operates according to her own inscrutable logic. T
 - Encountered at the Moonlit Marvels & Menagerie carnival in [Nicodranas](../world/Locations/Nicodranas/index.md)
 - The party has an outstanding agreement to help her
 
+## Appearances
+
+- [Session 1: Moonlit Marvels](../blog/posts/session-1.md) — Met in her funhouse at the carnival; struck a bargain with the party
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

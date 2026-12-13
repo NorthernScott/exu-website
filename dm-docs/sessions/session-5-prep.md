@@ -1,12 +1,13 @@
 ---
 title: "Session 5 Prep: In the Sluiceweave"
 date created: Sunday, September 14th 2025, 10:51:26 am
-date modified: Saturday, February 21st 2026, 6:03:23 pm
+date modified: Sunday, March 1st 2026, 10:58:42 am
 aliases: [session 5 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date:
 session date:
+notes file: "[[session-5-notes]]"
 ---
 
 # Session 5 Prep: In the Sluiceweave

@@ -1,9 +1,9 @@
 ---
 title: "Session 2: Low Tide"
 date created: Saturday, February 21st 2026, 5:59:23 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
-aliases: []
-tags: []
+date modified: Sunday, March 1st 2026, 11:03:57 am
+aliases: [Low Tide]
+tags: [blog, sessions]
 references:
 authors: [NorthernScott]
 categories: [Sessions]

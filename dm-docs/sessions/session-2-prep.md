@@ -1,9 +1,9 @@
 ---
 title: Session 2 Prep
 date created: Sunday, June 29th 2025, 10:34:35 am
-date modified: Saturday, February 21st 2026, 6:03:23 pm
+date modified: Sunday, March 1st 2026, 10:57:03 am
 aliases: [session 2 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date:
 session date:

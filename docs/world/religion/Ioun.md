@@ -23,7 +23,7 @@ references: [https://criticalrole.fandom.com/wiki/The_Knowing_Mentor]
 
 ## Overview
 
-![Sigil of Ioun|200](../../assets/images/sigil-ioun.png){ width=200, align=Right }
+![Sigil of Ioun](../../assets/images/sigil-ioun.png){ width=200, align=right }
 
 Ioun, the Knowing Mentor, also known as the Knowing Mistress, is the goddess of knowledge, prophecy, and skill.
 
@@ -44,3 +44,7 @@ Though the Knowing Mentor’s followers generally worship in private, as they ar
 ## Trivia
 
 1. Since the Knowing Mentor is the goddess of prophecy, some of her followers and servants have oracular abilities.
+
+## Campaign Connections
+
+- [Ada Glowsword](../../the-party/ada-glowsword.md) is a devotee of Ioun and a member of the [Cobalt Soul](../factions/cobalt-soul.md).

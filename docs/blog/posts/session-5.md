@@ -1,9 +1,9 @@
 ---
 title: "Session 5: The Overflow Chapel"
 date created: Saturday, February 21st 2026, 5:59:58 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
-aliases: []
-tags: []
+date modified: Sunday, March 1st 2026, 11:03:26 am
+aliases: [The Overflow Chapel]
+tags: [blog, sessions]
 references:
 authors: [NorthernScott]
 categories: [Sessions]

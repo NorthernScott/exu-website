@@ -1,9 +1,9 @@
 ---
 title: "Session 9 Prep: The Typhoon’s Rest"
 date created: Saturday, February 21st 2026, 5:51:35 pm
-date modified: Sunday, February 22nd 2026, 1:44:37 pm
+date modified: Sunday, March 1st 2026, 11:00:44 am
 aliases: [session 9 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date: 17-18 Dualahei 845 PD
 notes file: "[[session-9-notes]]"

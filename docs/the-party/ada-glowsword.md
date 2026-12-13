@@ -1,7 +1,7 @@
 ---
 title: Ada Glowsword
 date created: Saturday, April 19th 2025, 5:27:45 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
+date modified: Sunday, March 1st 2026, 12:54:28 pm
 aliases: []
 tags: [ada, character, pc]
 references: 
@@ -11,22 +11,23 @@ references:
 
 ## Summary
 
-| Name:        | Ada Glowsword                     |
-| ------------ | --------------------------------- |
-| Player:      | Lindsay                           |
-| Species:     | Gnome                             |
-| Gender:      | Female (she/her)                  |
-| Age:         | 20                                |
-| From:        | Zadash, Dwendalian Empire         |
-| Class:       | Wizard, School of Abjuration      |
-| Deity:       | [Ioun](../world/religion/Ioun.md) |
-| Affiliation: | Cobalt Soul                       |
+| Name:        | Ada Glowsword                                                                                                                         |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Player:      | Lindsay                                                                                                                               |
+| Species:     | Gnome                                                                                                                                 |
+| Gender:      | Female (she/her)                                                                                                                      |
+| Age:         | 20                                                                                                                                    |
+| From:        | Zadash, Dwendalian Empire                                                                                                             |
+| Class:       | Wizard, School of Abjuration                                                                                                          |
+| Deity:       | [Ioun](../world/religion/Ioun.md)                                                                                                     |
+| Affiliation: | Cobalt Soul                                                                                                                           |
+| Stats:       | *Max HP: 27*<br>*Base AC: 12*<br>*Initiative: +2*<br>*Passive Perception: 12*<br>*Passive Insight: 14*<br>*Passive Investigation: 18* |
 
 ### Where Is She Now?
 
 ## Description
 
-![Ada Glowsword|200](../assets/images/ada-glowsword.png){ width=200, align=right }
+![Ada Glowsword](../assets/images/ada-glowsword.png){ width=200, align=right }
 
 ## Personality
 

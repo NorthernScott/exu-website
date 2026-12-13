@@ -26,6 +26,11 @@ Dutiful and straightforward, Captain Marius carries the weight of his responsibi
 - Officer of the [Zhelezo](../world/factions/clovis-concord.md) in [Nicodranas](../world/Locations/Nicodranas/index.md)
 - Commissioned the party to explore the Sluiceweave
 
+## Appearances
+
+- [Session 2: Low Tide](../blog/posts/session-2.md) — Spoke with the party about the failing Sluiceweave
+- [Session 4: After the Wave](../blog/posts/session-4.md) — Formally commissioned the party to investigate the Sluiceweave
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

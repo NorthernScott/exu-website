@@ -1,9 +1,9 @@
 ---
 title: Nicodranas
 date created: Monday, April 21st 2025, 7:58:42 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
-aliases: []
-tags: [city, CurioShop, geography, location, Tavern, Temple, Wildmother]
+date modified: Sunday, March 1st 2026, 11:23:26 am
+aliases: [Nicodranas, Nicodranas Home]
+tags: [city, CurioShop, geography, location, Nicodranas, Tavern, Temple, wiki, Wildmother]
 references: [https://criticalrole.fandom.com/wiki/Nicodranas]
 ---
 
@@ -11,13 +11,13 @@ references: [https://criticalrole.fandom.com/wiki/Nicodranas]
 
 ## Overview
 
-!["Per fess undy azure and vert, issuant from the line of division a demi-sun in splendour Or, in chief three escallops argent; in base a lymphad Or, sails argent, flagged azure."|400](../../../assets/images/crest-nicodranas.png){ width=400, align=Right }
+![Crest of Nicodranas](../../../assets/images/crest-nicodranas.png){ width=400, align=right }
 
-![Map of Nicodranas|400](../../../assets/maps/map-nicodranas.png){ width=400, align=Right }
+![Map of Nicodranas](../../../assets/maps/map-nicodranas.png){ width=400, align=right }
 
 Nicodranas is the easternmost port city in the Menagerie Coast. Along with Port Damali it bookends the Menagerie Coast, although Nicodranas is approximately half the size of Port Damali. The city has colourful rooftops and towers vary in height and design, giving an eclectic visual of a jumble of cultures having built this space without a unified vision.
 
-The city exterior wall has many gates and archways with portcullises that are held up by a chain mechanism beyond the wall. The gates are guarded by [Zhelezo](../../factions/clovis-concord.md#Zhelezo), who provide policing and security in the city. Towards the coastline, the walls slowly diminish in steps and extend out into the ocean. The walls beyond the exterior were once grey, but through the years of accumulating seagull excrement they became light grey with white patterns. The docks on the eastern and western sides of the city are the Restless Wharf and the Open Quay.
+The city exterior wall has many gates and archways with portcullises that are held up by a chain mechanism beyond the wall. The gates are guarded by [Zhelezo](../../factions/clovis-concord.md#zhelezo), who provide policing and security in the city. Towards the coastline, the walls slowly diminish in steps and extend out into the ocean. The walls beyond the exterior were once grey, but through the years of accumulating seagull excrement they became light grey with white patterns. The docks on the eastern and western sides of the city are the Restless Wharf and the Open Quay.
 
 ## Neighbourhoods
 
@@ -67,7 +67,7 @@ The Open Quay is located on the western side of the docks. The Open Quay is the 
 
 #### Tidepeak Tower
 
-**[Tidepeak](https://criticalrole.fandom.com/wiki/Tidepeak "Tidepeak"):** A strange tower which sits in the center of the Open Quay and is owned by [Yussa Errenis](https://criticalrole.fandom.com/wiki/Yussa_Errenis "Yussa Errenis") a mage who is (possibly) at odds with the [Clovis Concord](<https://criticalrole.fandom.com/wiki/Clovis_Concord> “Clovis Concord”).
+**[Tidepeak](https://criticalrole.fandom.com/wiki/Tidepeak "Tidepeak"):** A strange tower which sits in the center of the Open Quay and is owned by [Yussa Errenis](https://criticalrole.fandom.com/wiki/Yussa_Errenis "Yussa Errenis") a mage who is (possibly) at odds with the [Clovis Concord](https://criticalrole.fandom.com/wiki/Clovis_Concord “Clovis Concord”).
 
 #### Seafloor’s Bounty
 
@@ -92,7 +92,7 @@ The Opal Archways district of Nicodranas is the oldest district of the town. It 
 
 #### Lavish Chateau
 
-The [Lavish Chateau](https://criticalrole.fandom.com/wiki/Lavish_Chateau "Lavish Chateau") is an esteemed hotel where the [Ruby of the Sea](https://criticalrole.fandom.com/wiki/Ruby_of_the_Sea "Ruby of the Sea") used to perform. Now supposedly owned jointly by the Ruby and a mysterious businessman from Zadash who typically goes by “The Gentleman.” [Jester Lavorre](https://criticalrole.fandom.com/wiki/Jester_Lavorre "Jester Lavorre") grew up in this hotel.
+The [Lavish Chateau](lavish-chateau.md) is an esteemed hotel where the [Ruby of the Sea](https://criticalrole.fandom.com/wiki/Ruby_of_the_Sea "Ruby of the Sea") used to perform. Now supposedly owned jointly by the Ruby and a mysterious businessman from Zadash who typically goes by “The Gentleman.” [Jester Lavorre](https://criticalrole.fandom.com/wiki/Jester_Lavorre "Jester Lavorre") grew up in this hotel.
 
 #### The Marquis Demesne
 

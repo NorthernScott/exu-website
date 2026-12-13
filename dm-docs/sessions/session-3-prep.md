@@ -1,12 +1,13 @@
 ---
 title: "Session 3 Prep: The Rising Sea"
 date created: Sunday, July 20th 2025, 11:05:14 am
-date modified: Saturday, February 21st 2026, 6:03:23 pm
+date modified: Sunday, March 1st 2026, 10:57:54 am
 aliases: [session 3 prep]
-tags: [dm-only, prep, session-template]
+tags: [dm-only, session-prep, sessions]
 references: [lazy-dm-prep-guide]
 in-game date:
 session date:
+notes file: "[[session-3-notes]]"
 ---
 
 # Session 3 Prep: The Rising Sea

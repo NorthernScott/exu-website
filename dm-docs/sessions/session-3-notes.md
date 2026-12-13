@@ -1,12 +1,12 @@
 ---
 title: Session 3 Notes
 date created: Saturday, February 21st 2026, 3:40:15 pm
-date modified: Saturday, February 21st 2026, 6:03:23 pm
+date modified: Sunday, March 1st 2026, 10:57:34 am
 aliases: [session 3 notes]
-tags: [dm-only, session-notes]
+tags: [dm-only, session-notes, sessions]
 references:
 in-game date:
-prep file: "[[Session 3 Prep]]"
+prep file: "[[session-3-prep]]"
 session date:
 ---
 

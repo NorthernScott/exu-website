@@ -27,6 +27,10 @@ Composed and precise, Reverend Duroy carries herself with the careful discipline
 - Serves under [the Marquess](the-marquess.md)
 - Provided potions to [Shin Cherou](../the-party/shin-cherou.md)
 
+## Appearances
+
+- [Session 4: After the Wave](../blog/posts/session-4.md) — Met the party at the palace; provided potions to Shin
+
 > [!DANGER]- Spoilers
 > ## Motivation
 >

@@ -1,9 +1,9 @@
 ---
-title: "Session 7: Fire and Stone"
+title: "Session 7: Fire and Air"
 date created: Saturday, February 21st 2026, 6:00:44 pm
-date modified: Saturday, February 21st 2026, 6:03:22 pm
-aliases: []
-tags: []
+date modified: Sunday, March 1st 2026, 11:04:11 am
+aliases: [Fire and Air]
+tags: [blog, sessions]
 references:
 authors: [NorthernScott]
 categories: [Sessions]
@@ -11,7 +11,7 @@ date: 2025-11-22
 draft: false
 ---
 
-# Session 7: Fire and Stone
+# Session 7: Fire and Air
 
 The carnival burned. The city prayed to an empty sky. And deep beneath the streets, a lantern answered with fire.
 
